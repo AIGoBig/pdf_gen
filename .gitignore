@@ -21,7 +21,8 @@ linux_deployment_tar/
 app/static/
 app/__pycache__/
 app/books/
-app/results/
+app/results/*
+!app/results/leadership_metric_scores.json
 app/group_study/__pycache__/
 static/
 log.txt
@@ -32,10 +33,12 @@ app.zip
 *.bak
 *.bak.*
 *.docx
+!app/group_study/*.docx
 *.xlsx
 *.csv
 *.json
 !app/group_study/*.json
+
 
 
 # Scripts
