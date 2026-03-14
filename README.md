@@ -1,8 +1,31 @@
 # PDF Generator Demo API
 
-使用 FastAPI + ReportLab + pyecharts 生成 PDF，支持带格式文本、表格、图片、雷达图与和弦关系图。提供 HTTP 接口接收分数并返回下载链接。
+使用 FastAPI + ReportLab + pyecharts 生成 PDF。
+
+## 🚀 快速启动与测试 (推荐)
+
+项目提供了一个全能脚本 `dev_guide.sh`，集成了启动、停止、状态检查和接口测试功能。
+
+```bash
+# 1. 查看帮助
+./dev_guide.sh
+
+# 2. 前台启动开发服务器 (支持热重载)
+./dev_guide.sh run
+
+# 3. 后台启动生产模式
+./dev_guide.sh start
+
+# 4. 检查服务状态
+./dev_guide.sh status
+
+# 5. 执行接口测试 (基础 / 团队调研)
+./dev_guide.sh test
+./dev_guide.sh test_group
+```
 
 ## 特殊说明
+
 
 source bin/activate && which python
 
