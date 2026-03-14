@@ -1,0 +1,1 @@
+.venv/bin/python app/pdf_generator_pyecharts_leadership_use.py

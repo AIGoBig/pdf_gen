@@ -1,0 +1,42 @@
+# Python/venv
+.venv/
+app/.venv/
+*.pyc
+__pycache__/
+
+# System
+.DS_Store
+
+# Large bundles
+pkg/
+pkg.zip
+pkg/*.zip
+linux_deployment_tar/
+
+# Archives
+*.tar.gz
+*.zip
+
+# App Specific
+app/static/
+app/__pycache__/
+app/books/
+app/results/
+app/group_study/__pycache__/
+static/
+log.txt
+render.html
+app.zip
+
+# Temp/Backup Files
+*.bak
+*.bak.*
+*.docx
+*.xlsx
+*.csv
+*.json
+!app/group_study/*.json
+
+
+# Scripts
+# Keeping script files as they seem useful for dev

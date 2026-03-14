@@ -1,0 +1,1 @@
+.venv/bin/python -m app.pdf_generator_pyecharts_drive_use

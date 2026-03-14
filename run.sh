@@ -1,0 +1,1 @@
+nohup uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload > log.txt 2>&1 & # 生产环境，后台启动方式
